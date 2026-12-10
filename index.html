@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNIT Cyber Lab | Security Learning</title>
+
+    <meta name="description"
+          content="A student website for learning cybersecurity and website security assessment.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: #ffffff;
+        }
+
+        header {
+            background: #101e35;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #42d6ff;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 18px;
+            text-decoration: none;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #42d6ff;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #087eaa;
+            padding: 13px 24px;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .courses {
+            padding: 45px 8%;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #172942;
+            padding: 25px;
+            border-radius: 10px;
+            width: 250px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #101e35;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>SNIT CYBER LAB</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Learn Cybersecurity</h1>
+
+    <p>
+        Welcome to SNIT Cyber Lab.
+        Learn Networking, Ethical Hacking,
+        Vulnerability Assessment and SOC Operations.
+    </p>
+
+    <a href="#courses" class="btn">
+        Explore Courses
+    </a>
+</section>
+
+<section class="courses" id="courses">
+    <h2>Our Learning Modules</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Ethical Hacking</h3>
+            <p>Learn security testing fundamentals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Network Security</h3>
+            <p>Understand ports, protocols and networks.</p>
+        </div>
+
+        <div class="card">
+            <h3>SOC Analyst</h3>
+            <p>Learn SIEM and threat monitoring.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="courses" id="about">
+    <h2>About This Lab</h2>
+
+    <p>
+        This website is created for educational
+        cybersecurity practice and security assessment.
+    </p>
+</section>
+
+<footer>
+    <p>SNIT Cyber Lab | Student Security Project</p>
+</footer>
+
+</body>
+</html>
